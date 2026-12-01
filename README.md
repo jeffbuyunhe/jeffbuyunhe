@@ -21,11 +21,12 @@
   <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img alt="Figma" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
   <img alt="Photoshop" src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" />
+  <img alt="Pytest" src="https://img.shields.io/badge/Pytest-fff?style=for-the-badge&logo=pytest&logoColor=000" />
   <img alt="Puppeteer" src="https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=fff" />
 </p>
 <h3>👷 What I'm working on now</h3>
 <ul>
-  <li>Toronto record store scraper</li>
+  <li><del>Toronto record store scraper</del></li>
   <li>Fitness section on personal website</li>
 </ul>
 <hr />
